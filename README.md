@@ -18,6 +18,14 @@
 
 **[下载 Mac 版](https://github.com/lippchan-cloud/orbitdesk/releases/download/v0.2.0/OrbitDesk-macOS-arm64.zip)**（Apple 芯片 · macOS 13+）　·　[安装说明](https://github.com/lippchan-cloud/orbitdesk/releases/tag/v0.2.0)　·　[查看源码](https://github.com/lippchan-cloud/orbitdesk)　·　[使用指南](https://github.com/lippchan-cloud/orbitdesk/blob/main/docs/guide.md)
 
+## [星陨战线 · STARFALL](https://github.com/lippchan-cloud/starfall)
+
+<a href="https://150.158.83.85/starfall/"><img src="https://raw.githubusercontent.com/lippchan-cloud/starfall/main/previews/home1440.jpg" width="680" alt="星陨战线主界面，点击驾驶苍隼出击"></a>
+
+驾驶「苍隼」擦弹蓄能，等首领变形时释放超载，击破它的第二形态。六章共 128 关，32 架战机都能进化、装配首领掉落的部件。**首章 20 关免登录。**
+
+**[在线试玩](https://150.158.83.85/starfall/)**　·　[手机扫码](https://raw.githubusercontent.com/lippchan-cloud/starfall/main/mobile-qr.png)　·　[查看源码](https://github.com/lippchan-cloud/starfall)　·　[下载本地版](https://github.com/lippchan-cloud/starfall/releases/latest)
+
 ## [三国 · 烽火行](https://github.com/lippchan-cloud/sanguo-wind)
 
 <a href="https://150.158.83.85/sanguo-wind/"><img src="https://raw.githubusercontent.com/lippchan-cloud/sanguo-wind/main/peach-grove.webp" width="680" alt="桃林初战 · 点击试玩"></a>
