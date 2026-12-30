@@ -10,6 +10,14 @@
 
 **[在线试玩](https://lippchan-cloud.github.io/breakrush/)**　·　[Mac 通用版](https://github.com/lippchan-cloud/breakrush/releases/download/v1.0.0/BreakRush-macOS-Universal.dmg)　·　[Windows x64](https://github.com/lippchan-cloud/breakrush/releases/download/v1.0.0/BreakRush-Windows-x64-Setup.exe)　·　[免安装 ZIP](https://github.com/lippchan-cloud/breakrush/releases/download/v1.0.0/breakrush.zip)　·　[安装说明](https://github.com/lippchan-cloud/breakrush/releases/latest)
 
+## [OrbitDesk](https://github.com/lippchan-cloud/orbitdesk) · NOMAD 表盘工作室
+
+<a href="https://github.com/lippchan-cloud/orbitdesk"><img src="https://raw.githubusercontent.com/lippchan-cloud/lippchan-cloud.github.io/main/assets/orbitdesk.png" width="680" alt="OrbitDesk 表盘编辑器，正在预览潮汐线表盘的时间、心率和电量"></a>
+
+我想让高驰 NOMAD 上的时间更醒目，也想随时看到秒数和心率。于是用 Rust 做了 OrbitDesk。在 Mac 上拖动数字、换配色，再用 260 像素限色预览检查可读性。还可以回看本地训练记录，试用蓝牙连接。
+
+**[下载 Mac 版](https://github.com/lippchan-cloud/orbitdesk/releases/download/v0.2.0/OrbitDesk-macOS-arm64.zip)**（Apple 芯片 · macOS 13+）　·　[安装说明](https://github.com/lippchan-cloud/orbitdesk/releases/tag/v0.2.0)　·　[查看源码](https://github.com/lippchan-cloud/orbitdesk)　·　[使用指南](https://github.com/lippchan-cloud/orbitdesk/blob/main/docs/guide.md)
+
 ## [三国 · 烽火行](https://github.com/lippchan-cloud/sanguo-wind)
 
 <a href="https://150.158.83.85/sanguo-wind/"><img src="https://raw.githubusercontent.com/lippchan-cloud/sanguo-wind/main/peach-grove.webp" width="680" alt="桃林初战 · 点击试玩"></a>
