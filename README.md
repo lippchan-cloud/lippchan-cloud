@@ -28,8 +28,8 @@
 
 ## [三国 · 烽火行](https://github.com/lippchan-cloud/sanguo-wind)
 
-<a href="https://150.158.83.85/sanguo-wind/"><img src="https://raw.githubusercontent.com/lippchan-cloud/sanguo-wind/main/peach-grove.webp" width="680" alt="桃林初战 · 点击试玩"></a>
+<a href="https://150.158.83.85/sanguo-wind/"><img src="https://raw.githubusercontent.com/lippchan-cloud/sanguo-wind/main/training.png" width="680" alt="吕布空翻旋戟 · 点击试玩"></a>
 
-提一把青龙偃月刀，闯过 60 关，找回十封散落在战场上的家书。Rust 桌面版支持离线游玩，登录后可以接着网页版的进度继续。
+**1.1.0 借将与空战**　按 T 借吕布入场，用方天画戟空翻旋斩，再换一把弩后撤连射。30 位名将、20 把兵器都能在练招场试用。[查看将谱](https://github.com/lippchan-cloud/sanguo-wind/blob/main/moves.md)
 
-**[在线试玩](https://150.158.83.85/sanguo-wind/)**　·　[Mac 通用版](https://github.com/lippchan-cloud/sanguo-wind/releases/download/v1.0.0/Fenghuoxing-1.0.0-macos-universal.dmg)　·　[Windows x64](https://github.com/lippchan-cloud/sanguo-wind/releases/download/v1.0.0/Fenghuoxing-1.0.0-windows-x64-setup.exe)　·　[Windows ARM64](https://github.com/lippchan-cloud/sanguo-wind/releases/download/v1.0.0/Fenghuoxing-1.0.0-windows-arm64-setup.exe)　·　[安装说明](https://github.com/lippchan-cloud/sanguo-wind/releases/latest)
+**[在线试玩](https://150.158.83.85/sanguo-wind/)**　·　[Mac 通用版（未公证）](https://github.com/lippchan-cloud/sanguo-wind/releases/download/v1.1.0/Fenghuoxing-1.1.0-macos-universal.dmg)　·　[Windows x64](https://github.com/lippchan-cloud/sanguo-wind/releases/download/v1.1.0/Fenghuoxing-1.1.0-windows-x64-setup.exe)　·　[Windows ARM64](https://github.com/lippchan-cloud/sanguo-wind/releases/download/v1.1.0/Fenghuoxing-1.1.0-windows-arm64-setup.exe)　·　[安装说明](https://github.com/lippchan-cloud/sanguo-wind/releases/latest)
